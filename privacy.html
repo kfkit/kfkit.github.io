@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Privacy policy · kfkit</title>
+<meta name="description" content="Privacy policy for kfkit and the maintainer's own OAuth applications.">
+<meta name="author" content="Ivan Abramov">
+<link rel="me" href="https://www.linkedin.com/in/ivan-abramov-8605078/">
+<style>
+  :root {
+    color-scheme: dark;
+    --bg: #0f1115; --fg: #e6e8eb; --muted: #9aa1a9;
+    --rule: #23262d; --accent: #6ea8fe;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0; padding: 5rem 1rem 6rem;
+    background: var(--bg); color: var(--fg);
+    font: 16px/1.65 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    -webkit-font-smoothing: antialiased;
+  }
+  main { max-width: 41rem; margin: 0 auto; }
+  h1 { font-size: 2rem; letter-spacing: -0.03em; margin: 0 0 .4rem; }
+  .tagline { color: var(--muted); margin: 0 0 2rem; }
+  h2 { font-size: .8125rem; text-transform: uppercase; letter-spacing: .09em;
+       color: var(--muted); font-weight: 600; margin: 2.5rem 0 1rem; }
+  p, ul { margin: 0 0 1rem; }
+  a { color: var(--accent); text-decoration: none; }
+  a:hover { text-decoration: underline; }
+  footer { margin-top: 4rem; padding-top: 1.5rem; border-top: 1px solid var(--rule);
+           color: var(--muted); font-size: .875rem; }
+</style>
+</head>
+<body>
+<main>
+  <h1>Privacy policy</h1>
+  <p class="tagline">Last updated 19 December 2026. <a href="/">kfkit</a></p>
+
+  <h2>This website</h2>
+  <p>kfkit.dev is a static site. It sets no cookies, runs no analytics and
+  loads nothing from other sites. The hosting provider, GitHub Pages, may keep
+  ordinary server logs; see GitHub's privacy statement.</p>
+
+  <h2>The maintainer's OAuth applications</h2>
+  <p>The maintainer registers a few Google OAuth applications for his own use,
+  for example <strong>mbserver-backup</strong>, which copies encrypted backups
+  of a home server to his own Google Drive. They are not offered to anyone
+  else.</p>
+  <ul>
+    <li>They ask only for the narrowest access they need. mbserver-backup uses
+    the <code>drive.file</code> scope: it sees only the files it created
+    itself, never the rest of the Drive.</li>
+    <li>The data stays in the account that granted access. Nothing is sent to
+    kfkit, sold, shared with third parties or used for advertising or to train
+    models.</li>
+    <li>Access tokens are stored only on the machines that run the
+    application. Access can be withdrawn at any time at
+    <a href="https://myaccount.google.com/permissions">myaccount.google.com/permissions</a>.</li>
+  </ul>
+  <p>Their use of information received from Google APIs adheres to the
+  <a href="https://developers.google.com/terms/api-services-user-data-policy">Google
+  API Services User Data Policy</a>, including the Limited Use requirements.</p>
+
+  <h2>Contact</h2>
+  <p>Questions go to the maintainer,
+  <a href="https://www.linkedin.com/in/ivan-abramov-8605078/" rel="me author">Ivan Abramov</a>.</p>
+
+  <footer>
+    Apache Kafka&reg; is a registered trademark of The Apache Software Foundation.
+    kfkit is an independent project, not affiliated with or endorsed by the ASF.
+  </footer>
+</main>
+</body>
+</html>
