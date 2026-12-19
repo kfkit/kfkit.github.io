@@ -7,11 +7,12 @@ after every review that found something these rules did not prevent.
 ## What this is
 
 The organisation site at [kfkit.dev](https://kfkit.dev): one static page,
-served by GitHub Pages from `main` (root). The map:
+served by GitHub Pages from `main` (root), plus a privacy policy page. The map:
 
 | Path | What |
 |---|---|
 | `index.html` | the whole site: markup and inline CSS, no build step |
+| `privacy.html` | privacy policy for the site and the maintainer's own OAuth apps (Google requires one to publish an app) |
 | `CNAME` | `kfkit.dev`, the apex domain for the organisation |
 | `.nojekyll` | serve files as they are, without Jekyll |
 | `README.md` | what this repository is, for people |
